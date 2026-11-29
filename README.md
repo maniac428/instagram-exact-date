@@ -29,3 +29,10 @@ Replaces relative dates such as `329w` and `48w` on Instagram's website with `YY
 If the link only displays code, paste it into Tampermonkey → Create a new script and press `Ctrl+S` to save.
 
 Only dates with an original timestamp are supported. All dates and times use KST (Asia/Seoul).
+
+
+---
+
+<sub>검색어 · Search keywords<br>
+한국어: 인스타그램 정확한 날짜 · 게시물 업로드 날짜 · 상대 날짜 변환 · 한국 시간 · 템퍼몽키<br>
+English: Instagram exact post date · upload timestamp · relative date converter · KST · Tampermonkey userscript</sub>
